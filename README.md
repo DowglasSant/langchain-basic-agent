@@ -1,6 +1,6 @@
 # Agente de busca com LangChain
 
-Este projeto faz parte do nosso aprendizado sobre agentes de IA com LangChain. Montamos um agente simples de linha de comando para entender como um modelo usa uma ferramenta externa e incorpora os resultados à resposta.
+Este projeto faz parte do meu aprendizado sobre agentes de IA com LangChain. Montamos um agente simples de linha de comando para entender como um modelo usa uma ferramenta externa e incorpora os resultados à resposta.
 
 ## Como funciona
 
